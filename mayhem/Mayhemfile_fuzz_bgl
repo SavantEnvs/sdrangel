@@ -1,0 +1,11 @@
+project: savantenvs/sdrangel
+target: fuzz_bgl
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_bgl
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bgl/testsuite

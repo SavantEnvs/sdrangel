@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_ieee802154
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_ieee802154
+    libfuzzer: true
+    timeout: 5

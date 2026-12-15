@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_paging
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_paging
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_httprequest
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_httprequest
+    libfuzzer: true
+    timeout: 5

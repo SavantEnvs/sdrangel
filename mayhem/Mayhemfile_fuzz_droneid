@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_droneid
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_droneid
+    libfuzzer: true
+    timeout: 5

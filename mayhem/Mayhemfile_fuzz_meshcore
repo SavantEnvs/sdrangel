@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_meshcore
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_meshcore
+    libfuzzer: true
+    timeout: 5

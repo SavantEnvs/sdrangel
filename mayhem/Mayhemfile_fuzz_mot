@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_mot
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_mot
+    libfuzzer: true
+    timeout: 5

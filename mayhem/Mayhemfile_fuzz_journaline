@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_journaline
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_journaline
+    libfuzzer: true
+    timeout: 5

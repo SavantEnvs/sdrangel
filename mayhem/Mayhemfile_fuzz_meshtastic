@@ -1,0 +1,7 @@
+project: savantenvs/sdrangel
+target: fuzz_meshtastic
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_meshtastic
+    libfuzzer: true
+    timeout: 5
